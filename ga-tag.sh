@@ -17,7 +17,7 @@ open(my $out, '>', $f) or exit 0;
 print $out $c;
 close $out;
 PERL
-REPOS="ai-prompt-structurer ai-tools-hub all-tools birthday-card-maker bold-text-generator calculator-hub ebook-creator ecard-maker fancy-text-generator fix-mistake free-tools grainy gta6website husain-digital name-generator passport-photo-maker pixel-arcade play-arcade signature-generator trending-songs url-shortener vice-city-ride webstudio27 winter-wonderland wordguess huain12.github.io"
+REPOS="ai-prompt-structurer ai-tools-hub all-tools birthday-card-maker bold-text-generator calculator ebook-store ecard-maker fancy-fonts fix-my-speaker free-tools grainy-gradient gta6website husain-digital-services name-generator passport-photo pixel-tools play-arcade signature-maker trending url-shortener vice-city-name-lab webstudio27 winter-decor wordguess huain12.github.io"
 ROOT="$PWD"
 mkdir -p /tmp/ga
 for r in $REPOS; do
