@@ -83,3 +83,6 @@ Sitemap: https://huain12.github.io/youtube-tools/sitemap.xml
 Sitemap: https://huain12.github.io/sitemap.xml
 
 Sitemap: https://huain12.github.io/yt-downloader/sitemap.xml
+
+Sitemap: https://huain12.github.io/interior-design-funnel/sitemap.xml
+
