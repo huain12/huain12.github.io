@@ -79,3 +79,5 @@ Sitemap: https://huain12.github.io/x-tools/sitemap.xml
 Sitemap: https://huain12.github.io/youtube-downloader-tools/sitemap.xml
 Sitemap: https://huain12.github.io/youtube-tools/sitemap.xml
 Sitemap: https://huain12.github.io/sitemap.xml
+
+Sitemap: https://huain12.github.io/yt-downloader/sitemap.xml
