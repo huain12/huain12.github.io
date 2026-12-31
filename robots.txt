@@ -34,6 +34,8 @@ Sitemap: https://huain12.github.io/html-media-tools/sitemap.xml
 Sitemap: https://huain12.github.io/html-pro-generators/sitemap.xml
 Sitemap: https://huain12.github.io/html-security-tools/sitemap.xml
 Sitemap: https://huain12.github.io/html-seo-tools/sitemap.xml
+
+Sitemap: https://huain12.github.io/word-search-puzzle-game/sitemap.xml
 Sitemap: https://huain12.github.io/html-table-data-tools/sitemap.xml
 Sitemap: https://huain12.github.io/html-tools/sitemap.xml
 Sitemap: https://huain12.github.io/html-utility-tools/sitemap.xml
