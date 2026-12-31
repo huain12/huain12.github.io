@@ -1,0 +1,39 @@
+name: IndexNow ping sitemap URLs
+on:
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit all sitemap URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request, urllib.error
+          KEY = "a4f7c9e21b8d4056f3a7c9e0b2d58164"
+          HOST = "huain12.github.io"
+          def get(u):
+              req = urllib.request.Request(u, headers={"User-Agent": "IndexNow-ping"})
+              return urllib.request.urlopen(req, timeout=30).read().decode()
+          def locs(x):
+              return re.findall(r"<loc>(.*?)</loc>", x)
+          subs = locs(get(f"https://{HOST}/sitemap.xml"))
+          print("sub-sitemaps:", len(subs))
+          urls = [f"https://{HOST}/"]
+          for s in subs:
+              try:
+                  urls += locs(get(s))
+              except Exception as e:
+                  print("skip", s, e)
+          urls = sorted(set(urls))
+          print("total URLs:", len(urls))
+          for i in range(0, len(urls), 10000):
+              batch = urls[i:i+10000]
+              data = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": batch}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", data=data, headers={"Content-Type": "application/json; charset=utf-8"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      print("IndexNow response:", r.status, "URLs:", len(batch))
+              except urllib.error.HTTPError as e:
+                  print("IndexNow error:", e.code, e.read().decode())
+                  raise SystemExit(1)
+          PY
