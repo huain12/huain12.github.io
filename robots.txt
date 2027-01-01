@@ -124,3 +124,4 @@ Sitemap: https://huain12.github.io/recipe-card-maker/sitemap.xml
 Sitemap: https://huain12.github.io/gift-tag-maker/sitemap.xml
 
 
+Sitemap: https://huain12.github.io/bookmark-maker-printable/sitemap.xml
