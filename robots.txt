@@ -114,3 +114,8 @@ Sitemap: https://huain12.github.io/plant-watering-schedule/sitemap.xml
 Sitemap: https://huain12.github.io/name-tag-maker/sitemap.xml
 Sitemap: https://huain12.github.io/thank-you-card-maker/sitemap.xml
 Sitemap: https://huain12.github.io/flashcard-maker-printable/sitemap.xml
+
+Sitemap: https://huain12.github.io/meal-planner-printable/sitemap.xml
+Sitemap: https://huain12.github.io/cleaning-schedule-printable/sitemap.xml
+
+
