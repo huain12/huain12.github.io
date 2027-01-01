@@ -125,3 +125,34 @@ Sitemap: https://huain12.github.io/gift-tag-maker/sitemap.xml
 
 
 Sitemap: https://huain12.github.io/bookmark-maker-printable/sitemap.xml
+
+Sitemap: https://huain12.github.io/word-scramble-generator/sitemap.xml
+Sitemap: https://huain12.github.io/crossword-puzzle-maker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/telling-time-worksheets/sitemap.xml
+Sitemap: https://huain12.github.io/money-counting-worksheets/sitemap.xml
+Sitemap: https://huain12.github.io/fraction-worksheets-generator/sitemap.xml
+Sitemap: https://huain12.github.io/number-line-generator/sitemap.xml
+Sitemap: https://huain12.github.io/place-value-chart-generator/sitemap.xml
+Sitemap: https://huain12.github.io/dot-to-dot-worksheets/sitemap.xml
+Sitemap: https://huain12.github.io/name-coloring-pages/sitemap.xml
+Sitemap: https://huain12.github.io/visual-schedule-maker-kids/sitemap.xml
+Sitemap: https://huain12.github.io/reward-chart-generator/sitemap.xml
+Sitemap: https://huain12.github.io/homework-planner-printable/sitemap.xml
+Sitemap: https://huain12.github.io/classroom-seating-chart-maker/sitemap.xml
+Sitemap: https://huain12.github.io/lesson-plan-template-maker/sitemap.xml
+Sitemap: https://huain12.github.io/attendance-sheet-generator/sitemap.xml
+Sitemap: https://huain12.github.io/grade-tracker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/packing-list-generator/sitemap.xml
+Sitemap: https://huain12.github.io/travel-itinerary-planner/sitemap.xml
+Sitemap: https://huain12.github.io/wedding-seating-chart-maker/sitemap.xml
+Sitemap: https://huain12.github.io/price-tag-maker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/savings-tracker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/workout-log-printable/sitemap.xml
+Sitemap: https://huain12.github.io/sleep-tracker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/mood-tracker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/baby-feeding-log-printable/sitemap.xml
+Sitemap: https://huain12.github.io/lost-pet-poster-maker/sitemap.xml
+Sitemap: https://huain12.github.io/menu-maker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/grocery-list-maker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/garden-planner-printable/sitemap.xml
+Sitemap: https://huain12.github.io/expense-tracker-printable/sitemap.xml
