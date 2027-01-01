@@ -102,3 +102,7 @@ Sitemap: https://huain12.github.io/sight-words-flashcards/sitemap.xml
 
 
 
+Sitemap: https://huain12.github.io/kids-certificate-maker/sitemap.xml
+Sitemap: https://huain12.github.io/scavenger-hunt-generator/sitemap.xml
+
+
