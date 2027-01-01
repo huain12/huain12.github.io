@@ -119,3 +119,8 @@ Sitemap: https://huain12.github.io/meal-planner-printable/sitemap.xml
 Sitemap: https://huain12.github.io/cleaning-schedule-printable/sitemap.xml
 
 
+
+Sitemap: https://huain12.github.io/recipe-card-maker/sitemap.xml
+Sitemap: https://huain12.github.io/gift-tag-maker/sitemap.xml
+
+
