@@ -89,3 +89,9 @@ Sitemap: https://huain12.github.io/interior-design-funnel/sitemap.xml
 
 Sitemap: https://huain12.github.io/name-tracing-worksheet/sitemap.xml
 
+
+Sitemap: https://huain12.github.io/chore-chart-generator/sitemap.xml
+Sitemap: https://huain12.github.io/multiplication-worksheet-generator/sitemap.xml
+Sitemap: https://huain12.github.io/cursive-practice-worksheet/sitemap.xml
+Sitemap: https://huain12.github.io/pantry-label-maker/sitemap.xml
+Sitemap: https://huain12.github.io/reading-log-generator/sitemap.xml
