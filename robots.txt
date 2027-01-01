@@ -104,5 +104,12 @@ Sitemap: https://huain12.github.io/sight-words-flashcards/sitemap.xml
 
 Sitemap: https://huain12.github.io/kids-certificate-maker/sitemap.xml
 Sitemap: https://huain12.github.io/scavenger-hunt-generator/sitemap.xml
-
-
+Sitemap: https://huain12.github.io/addition-subtraction-worksheets/sitemap.xml
+Sitemap: https://huain12.github.io/alphabet-tracing-worksheets/sitemap.xml
+Sitemap: https://huain12.github.io/printable-calendar-maker/sitemap.xml
+Sitemap: https://huain12.github.io/habit-tracker-printable/sitemap.xml
+Sitemap: https://huain12.github.io/water-intake-tracker/sitemap.xml
+Sitemap: https://huain12.github.io/pet-care-chart/sitemap.xml
+Sitemap: https://huain12.github.io/plant-watering-schedule/sitemap.xml
+Sitemap: https://huain12.github.io/name-tag-maker/sitemap.xml
+Sitemap: https://huain12.github.io/thank-you-card-maker/sitemap.xml
