@@ -60,6 +60,7 @@ Sitemap: https://huain12.github.io/seoforge/sitemap.xml
 Sitemap: https://huain12.github.io/sheet-tools/sitemap.xml
 Sitemap: https://huain12.github.io/signature-maker/sitemap.xml
 Sitemap: https://huain12.github.io/siteforge/sitemap.xml
+Sitemap: https://huain12.github.io/menu-tools-hub/sitemap.xml
 Sitemap: https://huain12.github.io/smart-calculators/sitemap.xml
 Sitemap: https://huain12.github.io/spinchoice/sitemap.xml
 Sitemap: https://huain12.github.io/teamshuffle/sitemap.xml
